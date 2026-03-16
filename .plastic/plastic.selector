@@ -1,0 +1,4 @@
+repository "Wasted@DreamChameleon@cloud"
+  path "/"
+    br "/main"
+    co "/main"
